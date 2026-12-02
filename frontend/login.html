@@ -1,0 +1,84 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Admin Login | Faculty Workload</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+    <main class="auth-shell">
+
+        <div class="auth-card">
+
+            <div class="brand-mark">FW</div>
+
+            <h1>Welcome back</h1>
+
+            <p>Sign in to Faculty Workload Management</p>
+
+            <form id="login-form">
+
+                <label>
+                    Email address
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="admin@college.edu"
+                        required
+                    >
+                </label>
+
+                <label>
+                    Password
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="Enter password"
+                        required
+                    >
+                </label>
+
+                <div class="form-line">
+
+                    <label class="check">
+                        <input type="checkbox" name="remember">
+                        Remember me
+                    </label>
+
+                    <a href="forgot-password.html">
+                        Forgot password?
+                    </a>
+
+                </div>
+
+                <button class="btn full" type="submit">
+                    Sign in
+                </button>
+
+            </form>
+
+            <p class="register-link">
+                New user?
+                <a href="register.html">Register now</a>
+            </p>
+
+            <small class="muted">
+                Sign in using your administrator account.
+            </small>
+
+        </div>
+
+    </main>
+
+</body>
+
+<script src="js/app.js"></script>
+
+</html>

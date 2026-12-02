@@ -1,0 +1,177 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Settings | Faculty Workload</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <a class="brand" href="index.html">
+            <span class="brand-icon">FW</span>
+            <span>
+                <b>Faculty Workload</b>
+                <small>Management System</small>
+            </span>
+        </a>
+
+        <nav>
+            <a class="nav-link" href="index.html">Dashboard</a>
+            <a class="nav-link" href="faculty.html">Faculty</a>
+            <a class="nav-link" href="departments.html">Departments</a>
+            <a class="nav-link" href="subjects.html">Subjects</a>
+            <a class="nav-link" href="classes.html">Classes & Sections</a>
+            <a class="nav-link" href="allocation.html">Workload Allocation</a>
+            <a class="nav-link" href="workload.html">Workload Summary</a>
+            <a class="nav-link" href="timetable.html">Timetable</a>
+            <a href="working_time.html" class="nav-link">
+    <span>Working Time</span>
+</a>
+
+<a href="leave.html" class="nav-link">
+    <span>Leave Management</span>
+</a>
+            <a class="nav-link" href="availability.html">Faculty Availability</a>
+            <a class="nav-link" href="reports.html">Reports</a>
+            <a class="nav-link active" href="settings.html">Settings</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html">↪ Sign out</a>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <div class="mobile-brand">Faculty Workload</div>
+
+            <div class="topbar-right">
+                <span class="muted">Academic Year 2026–27</span>
+
+                <div class="user-chip">
+                    <span class="avatar-small">A</span>
+                    <span>Administrator</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="content">
+
+            <section class="page-head">
+                <div>
+                    <h1>System Settings</h1>
+                    <p>Configure institution and academic preferences</p>
+                </div>
+            </section>
+
+            <!-- Institution Settings -->
+
+            <div class="panel">
+
+                <h2>Institution Details</h2>
+
+                <form class="form-grid" id="settings-form">
+
+                    <label>
+                        College name
+                        <input
+                            type="text"
+                            name="college_name"
+                            placeholder="Enter college name"
+                            required
+                        >
+                    </label>
+
+                    <label>
+                        Institution code
+                        <input
+                            type="text"
+                            name="institution_code"
+                            placeholder="Enter institution code"
+                            required
+                        >
+                    </label>
+
+                    <label>
+                        Administrator email
+                        <input
+                            type="email"
+                            name="admin_email"
+                            placeholder="admin@college.edu"
+                            required
+                        >
+                    </label>
+
+                    <label>
+                        Academic year
+                        <input
+                            type="text"
+                            name="academic_year"
+                            value="2026-27"
+                            required
+                        >
+                    </label>
+
+                    <label>
+                        Default weekly workload limit
+                        <input
+                            type="number"
+                            name="weekly_workload_limit"
+                            value="20"
+                            min="1"
+                            required
+                        >
+                    </label>
+
+                    <label>
+                        Working days per week
+                        <select name="working_days" required>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                        </select>
+                    </label>
+
+                    <div class="form-actions">
+                        <button class="btn" type="submit">
+                            Save Settings
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+
+            <!-- Account Settings -->
+
+            <div class="panel">
+
+                <h2>Account</h2>
+
+                <p>
+                    Manage your administrator account and sign-in preferences.
+                </p>
+
+                <a class="btn secondary" href="login.html">
+                    Sign out
+                </a>
+
+            </div>
+
+            <footer>
+                Faculty Workload Management System
+            </footer>
+
+        </div>
+
+    </main>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>

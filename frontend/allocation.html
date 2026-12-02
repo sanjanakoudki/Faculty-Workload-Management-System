@@ -1,0 +1,185 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Workload Allocation | Faculty Workload</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<aside class="sidebar">
+    <a class="brand" href="index.html">
+        <span class="brand-icon">FW</span>
+        <span>
+            <b>Faculty Workload</b>
+            <small>Management System</small>
+        </span>
+    </a>
+
+    <nav>
+        <a class="nav-link" href="index.html">Dashboard</a>
+        <a class="nav-link" href="faculty.html">Faculty</a>
+        <a class="nav-link" href="departments.html">Departments</a>
+        <a class="nav-link" href="subjects.html">Subjects</a>
+        <a class="nav-link" href="classes.html">Classes & Sections</a>
+        <a class="nav-link active" href="allocation.html">Workload Allocation</a>
+        <a class="nav-link" href="workload.html">Workload Summary</a>
+        <a class="nav-link" href="timetable.html">Timetable</a>
+        <a class="nav-link" href="working_time.html">Working Time</a>
+        <a class="nav-link" href="availability.html">Faculty Availability</a>
+        <a class="nav-link" href="reports.html">Reports</a>
+        <a class="nav-link" href="settings.html">Settings</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+        <a href="login.html">↪ Sign out</a>
+    </div>
+</aside>
+
+<main class="main">
+
+    <header class="topbar">
+        <div class="mobile-brand">Faculty Workload</div>
+
+        <div class="topbar-right">
+            <span class="muted">Academic Year 2026–27</span>
+
+            <div class="user-chip">
+                <span class="avatar-small">A</span>
+                <span>Administrator</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="content">
+
+        <section class="page-head">
+            <div>
+                <h1>Workload Allocation</h1>
+                <p>Assign subjects and class sections to faculty</p>
+            </div>
+        </section>
+
+        <!-- Create Allocation -->
+
+        <div class="panel">
+
+            <h2>Create allocation</h2>
+
+            <form id="allocation-form" class="form-grid">
+
+                <label>Academic year
+                    <input
+                        type="text"
+                        name="academic_year"
+                        value="2026-27"
+                        required>
+                </label>
+
+                <label>Faculty member
+                    <select
+                        name="faculty_id"
+                        id="allocation-faculty"
+                        required>
+                        <option value="">Select faculty</option>
+                    </select>
+                </label>
+
+                <label>Subject
+                    <select
+                        name="subject_id"
+                        id="allocation-subject"
+                        required>
+                        <option value="">Select subject</option>
+                    </select>
+                </label>
+
+                <label>Class & Section
+                    <select
+                        name="class_id"
+                        id="allocation-class"
+                        required>
+                        <option value="">Select class</option>
+                    </select>
+                </label>
+
+                <label>Weekly lecture hours
+                    <input
+                        type="number"
+                        name="lecture_hours"
+                        min="0"
+                        value="0"
+                        required>
+                </label>
+
+                <label>Weekly lab hours
+                    <input
+                        type="number"
+                        name="lab_hours"
+                        min="0"
+                        value="0"
+                        required>
+                </label>
+
+                
+
+                <div class="form-actions">
+                    <button class="btn" type="submit">
+                        Save allocation
+                    </button>
+
+                    <button class="btn secondary" type="reset">
+                        Clear
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+
+        <!-- Current Allocations -->
+
+        <div class="panel">
+
+            <h2>Current allocations</h2>
+
+            <div class="table-wrap">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Faculty</th>
+                            <th>Subject</th>
+                            <th>Class</th>
+                            <th>Lecture hours</th>
+                            <th>Lab hours</th>
+                            <th>Total hours</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="allocation-list">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <footer>
+            Faculty Workload Management System · Frontend demo
+        </footer>
+
+    </div>
+
+</main>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Faculty Registration | Faculty Workload</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+    <main class="auth-shell">
+
+        <div class="auth-card">
+
+            <div class="brand-mark">FW</div>
+
+            <h1>Create account</h1>
+
+            <p>Register as a faculty member</p>
+
+            <form id="register-form">
+
+                <label>
+                    Faculty ID
+                    <input type="text" name="faculty_id"
+                        placeholder="Enter faculty ID" required>
+                </label>
+
+                <label>
+                    Full name
+                    <input type="text" name="name"
+                        placeholder="Enter your name" required>
+                </label>
+
+                <label>
+                    Email address
+                    <input type="email" name="email"
+                        placeholder="Enter email address" required>
+                </label>
+
+                <label>
+                    Phone number
+                    <input type="tel" name="phone"
+                        placeholder="Enter phone number">
+                </label>
+
+                <label>
+                    Department
+                    <select name="department_id" id="register-department" required>
+                        <option value="">Select Department</option>
+                    </select>
+                </label>
+
+                <label>
+                    Designation
+                    <input type="text" name="designation"
+                        placeholder="Enter designation" required>
+                </label>
+
+                <label>
+                    Password
+                    <input type="password" name="password"
+                        placeholder="Create password" required>
+                </label>
+
+                <label>
+                    Confirm password
+                    <input type="password" name="confirm_password"
+                        placeholder="Confirm password" required>
+                </label>
+
+                <button class="btn full" type="submit">
+                    Register
+                </button>
+
+            </form>
+
+            <p class="register-link">
+                Already have an account?
+                <a href="login.html">Sign in</a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
